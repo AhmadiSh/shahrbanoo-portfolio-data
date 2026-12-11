@@ -1,59 +1,92 @@
 {
-  "projects":[
-   {
+  "projects": [
+    {
       "id": 0,
+      "title": "Liom",
+      "slug": "liom",
+      "summary": "A Persian women's health app for cycle tracking, pregnancy guidance and real-time chat, used by about 290K people.",
+      "description": "Liom helps women track menstrual cycles, predict periods and ovulation, and manage their pregnancy journey, with personalized insights and educational content in one place. I joined the team as a Flutter developer alongside a senior developer and built the real-time messaging system: chat list and conversations, delivery and read receipts, last-seen status, message editing and deletion, and local caching with Drift for fast loading.",
+      "category": { "id": 1, "name": "Health" },
+      "type": "APP",
+      "role": "Flutter Developer (client project, team of two)",
+      "status": "Live on Google Play and Cafe Bazaar",
+      "metrics": [
+        { "label": "Installs", "value": "290K" },
+        { "label": "Rating", "value": "4.5/5" },
+        { "label": "Ratings", "value": "7,738" }
+      ],
+      "platforms": ["Android"],
+      "cover": "/projects/liom/cover.png",
+      "banner": "/projects/liom/banner.png",
+      "mockup": "/projects/liom/mockup.png",
+      "gallery": [
+        "/projects/liom/screenshot-1.png",
+        "/projects/liom/screenshot-2.png",
+        "/projects/liom/screenshot-3.png",
+        "/projects/liom/screenshot-4.png"
+      ],
+      "color": "#7b3fbd",
+      "tags": ["Flutter", "Provider", "Socket.IO", "Drift", "Hive", "REST API"],
+      "githubUrl": "",
+      "url": ""
+    },
+    {
+      "id": 1,
       "title": "RedGuard",
       "slug": "redguard",
-      "summary": "An IoT mobile application for monitoring and controlling connected devices.",
-      "description": "RedGuard is a new generation of intelligent security systems based on the Internet of Things (IoT). This burglar alarm system for places is entirely independent. The SIM card installed on it allows Internet connection, SMS, and voice calls to send security alerts and control electrical equipment.",
-      "category": {
-        "id": 0,
-        "name": "IoT"
-      },
+      "summary": "An IoT security app to monitor and control smart alarm systems over Wi-Fi, SMS, call and cloud.",
+      "description": "RedGuard lets homeowners, businesses and installers remotely monitor and control alarm systems, sensors and electrical devices. As Senior Flutter Developer I designed a hybrid communication architecture with separate repositories for local (Wi-Fi and socket) and cloud (WebSocket) connectivity, encrypted local requests with AES-128, and built multi-step device setup and online/offline firmware (OTA) update flows.",
+      "category": { "id": 0, "name": "IoT" },
       "type": "APP",
+      "role": "Senior Flutter Developer",
+      "status": "Published on Cafe Bazaar and the App Store",
+      "metrics": [
+        { "label": "Platforms", "value": "Android + iOS" },
+        { "label": "Connectivity", "value": "Local + Cloud" },
+        { "label": "Security", "value": "AES-128" }
+      ],
+      "platforms": ["Android", "iOS"],
       "cover": "/projects/redguard/cover.png",
+      "banner": "/projects/redguard/banner.png",
+      "mockup": "/projects/redguard/mockup.png",
       "gallery": [
         "/projects/redguard/screenshot-1.png",
-        "/projects/redguard/screenshot-2.png"
+        "/projects/redguard/screenshot-2.png",
+        "/projects/redguard/screenshot-3.png",
+        "/projects/redguard/screenshot-4.png"
       ],
       "color": "#ad100a",
-      "tags": [
-        "Flutter",
-        "Dart",
-        "Clean Architecture",
-        "IoT"
-      ],
+      "tags": ["Flutter", "Clean Architecture", "BLoC", "WebSocket", "Sentry", "OTA"],
       "githubUrl": "",
       "url": "https://apps.apple.com/us/app/redguard/id6753646380"
     },
     {
-      "id": 1,
-      "title": "SmartTech+",
-      "slug": "smartTech",
-      "summary": "A Flutter-based IoT application for remotely monitoring, managing, and controlling connected smart security devices.",
-      "description": "SmartTech+ is an IoT-based mobile application designed to provide centralized access to connected security devices. It bridges hardware and software, enabling users to interact with their security systems through an intuitive mobile experience.",
-      "category": {
-        "id": 0,
-        "name": "IoT"
-      },
-      "type": "APP",
-      "cover": "/projects/gate/cover.png",
+      "id": 2,
+      "title": "Mahdyar",
+      "slug": "mahdyar",
+      "summary": "A kindergarten management platform for attendance, finance and parent communication, on web and Android.",
+      "description": "Mahdyar gives childcare centers one place for daily operations: attendance, finances, parent communication and administration, for managers, teachers and parents. I developed the Flutter app on my own, including the responsive web version, business logic, REST API integration, real-time chat with Socket.IO, and push notifications.",
+      "category": { "id": 2, "name": "Management" },
+      "type": "WEB + APP",
+      "role": "Flutter Developer (independent)",
+      "status": "Web app live; Android distributed to clients",
+      "metrics": [
+        { "label": "Platforms", "value": "Web + Android" },
+        { "label": "Build", "value": "Solo" },
+        { "label": "State", "value": "BLoC / Cubit" }
+      ],
+      "platforms": ["Web", "Android"],
+      "cover": "/projects/mahdyar/cover.png",
+      "banner": "/projects/mahdyar/banner.png",
+      "mockup": "/projects/mahdyar/mockup.png",
       "gallery": [
-        "/projects/gate/screenshot-1.png",
-        "/projects/gate/screenshot-2.png",
-        "/projects/gate/screenshot-3.png",
-        "/projects/gate/screenshot-4.png"
+        "/projects/mahdyar/screenshot-1.png",
+        "/projects/mahdyar/screenshot-2.png"
       ],
-      "color": "#0D1B3E",
-      "tags": [
-        "Flutter",
-        "Dart",
-        "Clean Architecture",
-        "IoT"
-      ],
+      "color": "#3f7cff",
+      "tags": ["Flutter Web", "BLoC", "Socket.IO", "Firebase", "Hive", "REST API"],
       "githubUrl": "",
-      "url": ""
+      "url": "https://web.mahdyar.net/"
     }
   ]
 }
-  
