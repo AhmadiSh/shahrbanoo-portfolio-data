@@ -20,10 +20,10 @@
       "banner": "/projects/liom/banner.png",
       "mockup": "/projects/liom/mockup.png",
       "gallery": [
-        "/projects/liom/screenshot-1.png",
-        "/projects/liom/screenshot-2.png",
-        "/projects/liom/screenshot-3.png",
-        "/projects/liom/screenshot-4.png"
+        "/projects/liom/screenshot-1.jpg",
+        "/projects/liom/screenshot-2.jpg",
+        "/projects/liom/screenshot-3.jpg",
+        "/projects/liom/screenshot-4.jpg"
       ],
       "color": "#7b3fbd",
       "tags": ["Flutter", "Provider", "Socket.IO", "Drift", "Hive", "REST API"],
@@ -50,10 +50,10 @@
       "banner": "/projects/redguard/banner.png",
       "mockup": "/projects/redguard/mockup.png",
       "gallery": [
-        "/projects/redguard/screenshot-1.png",
-        "/projects/redguard/screenshot-2.png",
-        "/projects/redguard/screenshot-3.png",
-        "/projects/redguard/screenshot-4.png"
+        "/projects/redguard/screenshot-1.jpg",
+        "/projects/redguard/screenshot-2.jpg",
+        "/projects/redguard/screenshot-3.jpg",
+        "/projects/redguard/screenshot-4.jpg"
       ],
       "color": "#ad100a",
       "tags": ["Flutter", "Clean Architecture", "BLoC", "WebSocket", "Sentry", "OTA"],
@@ -80,8 +80,8 @@
       "banner": "/projects/mahdyar/banner.png",
       "mockup": "/projects/mahdyar/mockup.png",
       "gallery": [
-        "/projects/mahdyar/screenshot-1.png",
-        "/projects/mahdyar/screenshot-2.png"
+        "/projects/mahdyar/screenshot-1.jpg",
+        "/projects/mahdyar/screenshot-2.jpg"
       ],
       "color": "#3f7cff",
       "tags": ["Flutter Web", "BLoC", "Socket.IO", "Firebase", "Hive", "REST API"],
