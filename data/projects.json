@@ -50,10 +50,10 @@
       "banner": "/projects/redguard/banner.png",
       "mockup": "/projects/redguard/mockup.png",
       "gallery": [
-        "/projects/redguard/screenshot-1.jpg",
-        "/projects/redguard/screenshot-2.jpg",
-        "/projects/redguard/screenshot-3.jpg",
-        "/projects/redguard/screenshot-4.jpg"
+        "/projects/redguard/screenshot-1.png",
+        "/projects/redguard/screenshot-2.png",
+        "/projects/redguard/screenshot-3.png",
+        "/projects/redguard/screenshot-4.png"
       ],
       "color": "#ad100a",
       "tags": ["Flutter", "Clean Architecture", "BLoC", "WebSocket", "Sentry", "OTA"],
