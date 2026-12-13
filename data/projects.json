@@ -31,7 +31,7 @@
       "url": "",
       "links":[
                 {"url":       "https://cafebazaar.ir/app/com.diacotdj.liom","label":"Cafe Bazaar"},
-        {"url":        "https://play.google.com/store/apps/details?id=com.diacotdj.liom","label":"Google Play"},
+        {"url":        "https://play.google.com/store/apps/details?id=com.diacotdj.liom","label":"Google Play"}
 
     
   
@@ -68,7 +68,7 @@
       "url": "https://apps.apple.com/us/app/redguard/id6753646380",
       "links":[
         {"url":   "https://cafebazaar.ir/app/com.safety_wave.red_guard_app","label":"Cafe Bazaar"},
-                {"url":        "https://apps.apple.com/us/app/redguard/id6753646380","label":"Apple Store"},
+                {"url":        "https://apps.apple.com/us/app/redguard/id6753646380","label":"Apple Store"}
 
      
       ]
