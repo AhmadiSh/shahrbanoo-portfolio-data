@@ -28,7 +28,11 @@
       "color": "#7b3fbd",
       "tags": ["Flutter", "Provider", "Socket.IO", "Drift", "Hive", "REST API"],
       "githubUrl": "",
-      "url": ""
+      "url": "",
+      "links":[
+        "https://cafebazaar.ir/app/com.diacotdj.liom",
+        "https://play.google.com/store/apps/details?id=com.diacotdj.liom"
+      ]
     },
     {
       "id": 1,
@@ -58,7 +62,11 @@
       "color": "#ad100a",
       "tags": ["Flutter", "Clean Architecture", "BLoC", "WebSocket", "Sentry", "OTA"],
       "githubUrl": "",
-      "url": "https://apps.apple.com/us/app/redguard/id6753646380"
+      "url": "https://apps.apple.com/us/app/redguard/id6753646380",
+      "links":[
+        "https://apps.apple.com/us/app/redguard/id6753646380",
+        "https://cafebazaar.ir/app/com.safety_wave.red_guard_app"
+      ]
     },
     {
       "id": 2,
