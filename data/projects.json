@@ -11,9 +11,9 @@
       "role": "Flutter Developer (client project, team of two)",
       "status": "Live on Google Play and Cafe Bazaar",
       "metrics": [
-        { "label": "Installs", "value": "290K" },
-        { "label": "Rating", "value": "4.5/5" },
-        { "label": "Ratings", "value": "7,738" }
+        { "label": "Installs", "value": "100K+" },
+        { "label": "Rating", "value": "4.5" },
+        { "label": "Ratings", "value": "2,000+" }
       ],
       "platforms": ["Android"],
       "cover": "/projects/liom/cover.png",
@@ -68,6 +68,11 @@
         {"url":"https://apps.apple.com/us/app/redguard/id6753646380","label":"Apple Store"},
         {"url":   "https://cafebazaar.ir/app/com.safety_wave.red_guard_app","label":"Cafe Bazaar"}
       ]
+      "metrics": [
+        { "label": "Installs", "value": "2K+" },
+        { "label": "Rating", "value": "4.8" },
+        { "label": "Ratings", "value": "100+" }
+      ],
     },
     {
       "id": 2,
