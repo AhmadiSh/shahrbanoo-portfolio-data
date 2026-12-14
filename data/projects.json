@@ -13,7 +13,7 @@
       "metrics": [
         { "label": "Installs", "value": "100K+" },
         { "label": "Rating", "value": "4.5" },
-        { "label": "Ratings", "value": "2,000+" }
+        { "label": "Ratings", "value": "2k+" }
       ],
       "platforms": ["Android"],
       "cover": "/projects/liom/cover.png",
@@ -46,8 +46,6 @@
       "status": "Published on Cafe Bazaar and the App Store",
       "metrics": [
         { "label": "Installs", "value": "2K+" },
-        { "label": "Rating", "value": "4.8" },
-        { "label": "Ratings", "value": "100+" },
         { "label": "Platforms", "value": "Android + iOS" },
         { "label": "Connectivity", "value": "Local + Cloud" }
       ],
