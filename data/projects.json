@@ -4,7 +4,7 @@
       "id": 0,
       "title": "Liom",
       "slug": "liom",
-      "summary": "A Persian women's health app for cycle tracking, pregnancy guidance and real-time chat, used by about 290K people.",
+      "summary": "A Persian women's health app for cycle tracking, pregnancy guidance and real-time chat, used by about 100K people.",
       "description": "Liom helps women track menstrual cycles, predict periods and ovulation, and manage their pregnancy journey, with personalized insights and educational content in one place. I joined the team as a Flutter developer alongside a senior developer and built the real-time messaging system: chat list and conversations, delivery and read receipts, last-seen status, message editing and deletion, and local caching with Drift for fast loading.",
       "category": { "id": 1, "name": "Health" },
       "type": "APP",
